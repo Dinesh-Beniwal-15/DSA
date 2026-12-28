@@ -152,4 +152,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Dinesh-Beniwal-15/DSA/tree/master/0050-powx-n) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dinesh-Beniwal-15/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
