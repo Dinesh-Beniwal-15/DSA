@@ -5,15 +5,17 @@ class Solution {
         int sum=0;
 
         for(int i=0;i<n;i++){
-            sum+=nums[i];
+            int curr=nums[i];
+            sum+=curr;
             if(sum>max){
                 max=sum;
             }
-
             if(sum<0){
                 sum=0;
             }
         }
+
+        
         return max;
     }
 }
